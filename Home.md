@@ -9,6 +9,10 @@ Citybound is a new city-building game, developed independently by Anselm Eickhof
 
 This wiki serves as the main source of detailed information about the game.
 
+# Releases & Manuals
+
+* Road & Traffic Prototype
+
 # Citybound in the Web
 
 * Homepage
@@ -17,11 +21,7 @@ This wiki serves as the main source of detailed information about the game.
 * Crowdfunding on Patreon
 * Video Updates on YouTube / Livestreaming on Beam
 * Twitter / Email Newsletter
-* Open Source / Bugtracking / Planning
-
-# Releases & Manuals
-
-* Road & Traffic Prototype
+* Open Source / Bugtracking / Mid-Term Planning
 
 # Wiki Rules
 
