@@ -15,10 +15,8 @@ This wiki serves as the main source of detailed information about the game.
 * Development Blog
 * Main Community on Reddit
 * Crowdfunding on Patreon
-* Video Updates on YouTube
-* Twitter
-* Email Newsletter
-* Livestreams
+* Video Updates on YouTube / Livestreaming on Beam
+* Twitter / Email Newsletter
 * Open Source / Bugtracking / Planning
 
 # Releases & Manuals
