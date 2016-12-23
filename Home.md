@@ -1,0 +1,30 @@
+# Citybound Wiki
+
+Citybound is a new city-building game, developed independently by Anselm Eickhoff.
+
+* Goals & Motivations
+* Comparison To Existing Games
+* Frequently Asked Questions
+* Development History
+
+This wiki serves as the main source of detailed information about the game.
+
+# Citybound in the Web
+
+* Homepage
+* Development Blog
+* Main Community on Reddit
+* Crowdfunding on Patreon
+* Video Updates on YouTube
+* Twitter
+* Email Newsletter
+* Livestreams
+* Open Source / Bugtracking / Planning
+
+# Releases & Manuals
+
+* Road & Traffic Prototype
+
+# Wiki Rules
+
+Your help in documenting the state of Citybound is very welcome! Make sure to distinguish already existing features with plans and use direct quotes of something I said if possible. When in doubt, just ask me!
