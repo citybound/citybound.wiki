@@ -1,6 +1,6 @@
 # Roads & Traffic Prototype 1
 
-# Dowloading
+# Downloading
 
 Go to [Releases](https://github.com/aeickhoff/citybound/releases) and get the binary for your platform!
 
@@ -12,7 +12,8 @@ Go to [Releases](https://github.com/aeickhoff/citybound/releases) and get the bi
 
 # Running
 
-* You might need to explicitly allow running untrusted applications!
+* You might need to explicitly allow running untrusted applications on Windows & MacOS
+* You need to mark the file as executable under linux
 
 # Controls
 
