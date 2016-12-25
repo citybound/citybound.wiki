@@ -41,6 +41,10 @@ Depending on the zoom level, you either manipulate a whole road, one side of a r
 * Create parallel lane: `Hover + Click` immediately right of selection
 * Continue road/side/lane: `Click` road/side/lane close to its start or end
 
+## Implementing Plan
+
+* Implement plan: `Return`
+
 ## Spawning Cars
 
 * Spawn cars: `C` (you can see the number of cars in the small debug text in the top left corner as "batch 8000")
