@@ -4,7 +4,7 @@ Citybound is a new city-building game, developed independently by Anselm Eickhof
 
 * Goals & Motivations
 * Comparison To Existing Games
-* Frequently Asked Questions
+* [Frequently Asked Questions](https://github.com/citybound/citybound/wiki/FAQ)
 * Development History
 
 This wiki serves as the main source of detailed information about the game.
