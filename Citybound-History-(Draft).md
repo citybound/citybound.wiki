@@ -2,9 +2,9 @@
 
 ***
 
-Citybound is an indie City-building game announced on the 2nd of March 2014. It is currently in developed my German programmer Anselm Eickoff. It is intended to run on Windows, Linux and Mac OS platforms.
-The game is currently in early development utilising the relatively new low-level high performance Rust Language. Citybound will utilise an actor pathfinding simulation approach and is planned to have procedurally generated lots and buildings to ‘allow for much more convincing and varied cityscapes.’ 
-The Demonym for Citybound is ‘Citizens’.
+Remarks by Anselm:
+* I removed the initial section about what Citybound is - that is already explained elsewhere and I would like to be in control of such central messaging
+* This initial version of the history collected by `Yukineko-san` is very thorough, but hard to read - I think a mostly-list format with more headlines would give the document much more structure and give an easier overview
 
 # Development
 
