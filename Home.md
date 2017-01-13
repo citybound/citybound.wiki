@@ -1,6 +1,6 @@
 # Welcome to the Official Citybound Wiki!
 
-[Citybound](https://github.com/citybound/citybound/wiki/Citybound) is a new city-building game, developed independently by Anselm Eickhoff.
+[Citybound](http://cityboundsim.com) is a new city-building game, developed independently by Anselm Eickhoff.
 
 * [Frequently Asked Questions](https://github.com/citybound/citybound/wiki/FAQ)
 * [Development History](https://github.com/citybound/citybound/wiki/Citybound-History-(Draft))
