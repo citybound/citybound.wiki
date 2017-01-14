@@ -165,4 +165,4 @@ Anselm announced that he was working on a “mind-blowing super-secret update”
 
 * A pull-request making “low-level rgibf” more idiomatic for Rust was integrated and the adoption of rustfmt and continuous integration (Travis) was also implemented on 12th of January. On the same day a guild written by Anselm about how set-up for contributing was written for the community willing to contribute to the code.  
 
-* Work began on radical simplification of low-level engine code, along with community contributor 'martinrlilja' beginning "the first sketch of simple-mod loading" on the on the 13th of January.  
+* Work began on radical simplification of low-level engine code, along with community contributor 'martinrlilja' beginning "the first sketch of simple-mod loading" on the 13th of January.  
