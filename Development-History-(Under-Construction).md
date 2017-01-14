@@ -164,6 +164,6 @@ Anselm announced that he was working on a “mind-blowing super-secret update”
 
 * By 11th of January, a plan with in regards to modding was improvised utilising Dynamic Rust libraries after discussion with community contributors on Github.  The update also stated a bigger focus would be on clarifying “UI-related developments blocked by a lack of clear concept about code UI architecture”. A simple workaround for a bug on clicking on existing built roads causing a simulation panic. 
 
-*A pull-request making “low-level rgibf” more idiomatic for Rust was integrated and the adoption of rustfmt and continuous integration (Travis) was also implemented on 12th of January. On the same day a guild written by Anselm about how set-up for contributing was written for the community willing to contribute to the code.  
+* A pull-request making “low-level rgibf” more idiomatic for Rust was integrated and the adoption of rustfmt and continuous integration (Travis) was also implemented on 12th of January. On the same day a guild written by Anselm about how set-up for contributing was written for the community willing to contribute to the code.  
 
 * Work began on radical simplification of low-level engine code, along with community contributor 'martinrlilja' beginning "the first sketch of simple-mod loading" on the on the 13th of January.  
