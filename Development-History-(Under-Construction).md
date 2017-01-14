@@ -10,8 +10,7 @@ Remarks by Anselm:
 
 Yukineko-san:
 * Let me know what you think of the new format Anselm! 😄 
-* Will need to make a new changelog page for a very brief quick reference on officially released prototypes. (Changes can be backtracked from issues and the Devblog) 
-
+* Will need to make a new version history page for an overview for reference on officially released prototypes and link each version from the version history page to each individual version page outlining the changes. (The changes can be backtracked from issues and the Devblog). 
 
 # Development History
 
@@ -45,7 +44,7 @@ Dynamic procedural building generation and a procedural geometry system were imp
 
 * On the 28th of May, further work was done on the new road system with included a rewritten architecture, automated creation of T-intersections and smarter connection of non-aligned roads according to the “Road to Alpha, Week 12 – Picking it Up Again” update.
 
-* During the 4th of June update “The Road to Alpha, Week 13 – Just a Quick One”. Further road improvements were made including the ability to extend T-intersections into r-way (or more) intersections and being able to connect to the middle of existing road segments. 
+* During the 4th of June update “The Road to Alpha, Week 13 – Just a Quick One”. Further road improvements were made including the ability to extend T-intersections into four-way (or more) intersections and being able to connect to the middle of existing road segments. 
 
 * “The Road to Alpha, Week 14 – Intermezzo and Design Goals” update, posted on the 10th of June worked on the integration of the new road system with existing systems and provided insight to more ‘concrete’ design goals of ‘realism and fun’.
 By the 18th of June, the traffic simulation was integrated into the new ‘spaghetti’ road system. This was showcased on “The Road to Alpha, Week 15 – A Mixed Bag.
@@ -89,7 +88,7 @@ By the 16th of December, a basic version of automatic intersections and road mar
 
 #### **First Quarter (Q1)**
 
-* The first Developer Diary update “Where do your think you’re going?” was posted on the 7th of January. The diary showed the first visible progress from the new revamped road system and showed comparisons between the new system and the older ‘spaghetti’ system.
+* The first Developer Diary update “Where do you think you’re going?” was posted on the 7th of January. The diary showed the first visible progress from the new revamped road system and showed comparisons between the new system and the older ‘spaghetti’ system.
 The second developer diary update “Intersection soup” posted on the 10th of January showed continued progress on the new road system, with fixes on cars following multisegment roads and implementing a geometry code to fix the cars suddenly speeding up and slowing down in narrow corners. The developer diary also explored intersection overlap detection and arbitrary paths debugging.
 
 * On January 12th, the third developer diary “The Struggle” further explored lane overlaps in intersections. An idea conceived by Michael was implemented on the arbitrary paths debugging tool to aid in the investigation of missing overlaps in intersections. It was concluded that the overlap intervals were completely fine, however there was a bug in the code of the debugging tool that drew the coloured lines. Another bug was also fixed with merging overlaps. 
