@@ -1,12 +1,19 @@
 **Note:** *This document is work-in-progress and does not (yet) constitute official documentation of the Citybound project.*
 
+-Amselm
+
 ***
 
 Remarks by Anselm:
 * I removed the initial section about what Citybound is - that is already explained elsewhere and I would like to be in control of such central messaging
 * This initial version of the history collected by `Yukineko-san` is very thorough, but hard to read - I think a mostly-list format with more headlines would give the document much more structure and give an easier overview
 
-# Development
+Yukineko-san:
+* Let me know what you think of the new format Anselm! 😄 
+* Will need to make a new changelog page for a very brief quick reference on officially released prototypes. (Changes can be backtracked from issues and the Devblog) 
+
+
+# Development History
 
 ## Initial Announcement, JavaScript and WebGL (2014 - 2016)
 
@@ -30,7 +37,7 @@ Dynamic procedural building generation and a procedural geometry system were imp
 
 * During “The Road to Alpha, Week 7 – First Signs of Gameplay Detected”, update on the 23rd of April, it was decided that Citybound will have “both a statistical and agent-based simulation.” A statistical simulation for planning and demand was implemented, along with a resource management system and city dynamics.  A construction planner, building type system and global simulation parameters were also implemented in the update.
 
-* Anselm announced that he quit his part time job to allow further focus on Citybound and University on the 29th of April in the “The Road to Alpha, Week 8 Intermezzo and Big Announcement” devblog update. He also started working on the integration of traffic simulation with the city simulation.
+* Anselm announced that he quit his part time job to allow further focus on Citybound and University on the 29th of April in the “The Road to Alpha, Week 8 Intermezzo and Big Announcement” devblog update. He had also started working on the integration of traffic simulation with the city simulation.
 
 * By the 7th of May, the statistical and agent-based system began being connected, a user interface that displayed information on residents/employees and a time system was implemented on “The Road to Alpha, Week 9 – A Day In the life of a Citizen” update. 
 
@@ -109,7 +116,7 @@ Lane overlap detection and making cars aware of overlaps was further implemented
 
 * Anselm had announced on the 12th of November in “The Road to Alpha, Week 96 – Committing to ...” video update that he would make the game partially open sourced, through open sourcing small modules of the then game engine that was in development. The update video update also discussed that there a lot of background work in progress towards the game engine, and that livestreams would be done at Friday and Saturday Mornings Central European time. 
 
-* On the 27th of November, Anselm had migrated to do livestreams on Beam.pro as opposed to Twitch due to lower stream delays. On the same day, another update was posted where Anselm had announced that Michael had left Citybound due to “unrelated personal issues”. The paired programmers parted on “best terms” with Michaels code being open source for “best use of it in the future.”
+* On the 27th of November, Anselm had migrated to do livestreams on Beam.pro as opposed to Twitch due to lower stream delays. On the same day, another update was posted where Anselm had announced that Michael had left Citybound due to “unrelated personal issues”. The paired programmers parted on “best terms” with Michael's code being open source for “best use of it in the future.”
 
 ### 2016
 ***
@@ -120,7 +127,9 @@ Lane overlap detection and making cars aware of overlaps was further implemented
 
 ## Migration to C++ (February 2016 – December 2016)
 
-* On the 1st of February, a text update “After just two years, I’m starting properly!” was posted which announced that Citybound be written to C++. Anselm says that “During the whole development of Citybound I was half-knowlingly waiting for the day where my selection of technologies would turn out to be inadequate. This day has come.” Anselm had found that “JavaScript and WebGL [were] amazing for what they [were], but for what I want[ed] to do (create the best sim game ever) they’re too slow and too restrictive.” Anselm had reviealed that he “needed to see [JavaScript and WebGL] fail before my own eyes, after actually trying.” Anselm had decided that the point that he had failed was “after implementing custom memory handling”. By this point he then realised and writes in the update “my workarounds were beautiful, but in practice impossible”. 
+#### **First Quarter (Q1)**
+
+* On the 1st of February, a text update “After just two years, I’m starting properly!” was posted which announced that Citybound be written to C++. Anselm says that “During the whole development of Citybound I was half-knowingly waiting for the day where my selection of technologies would turn out to be inadequate. This day has come.” Anselm had found that “JavaScript and WebGL [were] amazing for what they [were], but for what I want[ed] to do (create the best sim game ever) they’re too slow and too restrictive.” Anselm had revealed that he “needed to see [JavaScript and WebGL] fail before my own eyes, after actually trying.” Anselm had decided that the point that he had failed was “after implementing custom memory handling”. By this point he then realised and writes in the update “my workarounds were beautiful, but in practice impossible”. 
 
 * The update post also discussed how old code would be used and ported to C++, with the road, economy and graphics and all other gameplay elements needed to be rewritten.  Other advantages and queries which contributed to the switch from JavaScript and WebGL to C++ was also discussed in the post. 
 
@@ -128,7 +137,7 @@ Lane overlap detection and making cars aware of overlaps was further implemented
 
 #### **Second Quarter (Q2)**
 
-* By the 17th of April, a basic ‘compass’ – a “core geometry module”, a ‘whiteboard’ – “a helper library to quickly display 2D drawings, Izy – another “helper library for iterators in C++” was implemented. The text update further mentions that Anselm was implementing monet – “a custom-tailored minimal deferred and physical based rendering engine”. A goal towards “Benchmark 1” was also summarized, which consisted of re-implementing basic planning mode for roads and traffic simulation. Along with stress testing the traffic simulations and ‘renderer’ with the maximum amount of cars.  
+* By the 17th of April, a basic ‘compass’ – a “core geometry module”, a ‘whiteboard’ – “a helper library to quickly display 2D drawings, Izy – another “helper library for iterators in C++” was implemented. The text update further mentions that Anselm was implementing Monet – “a custom-tailored minimal deferred and physical based rendering engine”. A goal towards “Benchmark 1” was also summarized, which consisted of re-implementing basic planning mode for roads and traffic simulation. Along with stress testing the traffic simulations and ‘renderer’ with the maximum amount of cars.  
 Anselm announced that he was working on a “mind-blowing super-secret update” on the 29th of May in the “Backgrounds: A Tale of Two Worlds” post. The text update also discusses and explores state handling and introducing exploring and adopting “double buffers” – a type of graphics memory handler concept to implement into the memory handling of the simulation. 
 
 * On the 13th of July, Anselm discusses memory layouts, the lowest common denominators, the actors and messaging passing system. He also mentions he is planning to be moving countries soon and that he is still working on his “mind-blowing, super-secret update” in which states that he “doesn’t know how long it will take.” 
@@ -142,14 +151,14 @@ Anselm announced that he was working on a “mind-blowing super-secret update”
 
 * A Reddit post made on the 22nd of November “So I just talked to Santa…” on the Citybound subreddit by Anselm hinted that a ‘gift’ would be coming on Christmas day. 
 
-* On the 25th of December, a video update “Christmas 2016 Announcement” was posted, where Anselm had an announced that he moved to Iceland for 6 months, and that he had switched to implementing Citybound natively using Rust. He also announced a new long term plan in which he would use Patreon be financially independent in order to focus his efforts solely on Citybound full time. The game also became fully open source and became the code became fully availiable on Github. A “Roads and Traffic Prototype 1” was released which was the result of 2-3 months of “getting something interactive going”. 
+* On the 25th of December, a video update “Christmas 2016 Announcement” was posted, where Anselm had an announced that he moved to Iceland for 6 months, and that he had switched to implementing Citybound natively using Rust. He also announced a new long term plan in which he would use Patreon be financially independent in order to focus his efforts solely on Citybound full time. The game also became fully open source and became the code became fully available on Github. A “Roads and Traffic Prototype 1” was released which was the result of 2-3 months of “getting something interactive going”. 
 
 ### 2017
 ***
 
 #### **First Quarter (Q1)**
 
-* On the 9th of January, Anselm announced on the Citybound Subreddit that “Tomorrow will be my first working day at my new job: Citybound”, in which on the same day posted an update that he had added a new Contributor License Agreement and implemented new camera controls, corrected documentations, cleaned up rendering and text-rendering codes contributed by the community. 
+* On the 9th of January, Anselm announced on the Citybound Subreddit that “Tomorrow will be my first working day at my new job: Citybound”, in which on the same day posted an update that he had added a new Contributor License Agreement and implemented new camera controls, corrected documentations, cleaned up rendering and text-rendering codes contributed by community members 'Kingoflolz' and 'martinrlilja'. 
 
 * On the 10th of January, two bug fixes including Citybound not running on older Mac OS versions and self-intersecting roads not being built properly was fixed. New community contributed implementations included of camera pitching, making Rust compatible with the latest version of Rust allowing for incremental compilation. Further code cleaning was further done on the planning UI code. 
 
