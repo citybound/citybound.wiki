@@ -5,6 +5,8 @@ Yukineko-san Remarks:
 
 * I'll wait Anselm feedback to see what he thinks.
 
+Anselm's feedback: Sorry for not letting you know earlier, but this is exactly what GitHub's [Releases Feature](https://github.com/citybound/citybound/releases) is for. I will create Changelogs + link to individual version wiki page there (starting with future versions). 'Roads and Traffic prototype 1' is already supposed to be a single version page, the next version will get its own one (since controls change) and so on. So as soon as you see this, please delete this page here!
+
 
 ***
 
