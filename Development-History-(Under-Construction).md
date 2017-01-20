@@ -165,4 +165,8 @@ Anselm announced that he was working on a “mind-blowing super-secret update”
 
 * A pull-request making “low-level rgibf” more idiomatic for Rust was integrated and the adoption of rustfmt and continuous integration (Travis) was also implemented on 12th of January. On the same day a guild written by Anselm about how set-up for contributing was written for the community willing to contribute to the code.  
 
-* Work began on radical simplification of low-level engine code, along with community contributor 'martinrlilja' beginning "the first sketch of simple-mod loading" on the 13th of January.  
+* Work began on radical simplification of low-level engine code, along with community contributor `martinrlilja` beginning "the first sketch of simple-mod loading" on the 13th of January. By the 16th, this simplification was complete resulting in further optimizations and preventing "an entire class of bugs."
+
+* Documentation and code cleaning of the low-level engine began on the 17th and 18th of January. Anselm had also decided and announced a two-phased working cycle consisting of a Phase A which introduces new features and a Phase B which aims to  fix bugs, polish architectures, clean, refine and optimize the code. Anselm stated that he would continue on phase B until the end of January where he will then begin working on a basic economy in phase A again. 
+
+* By 19th of January the Kay actor system documentation was up to date and Gitter chatroom was established for developer discussions.  
