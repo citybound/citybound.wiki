@@ -12,6 +12,9 @@ Yukineko-san:
 * Let me know what you think of the new format Anselm! 😄 
 * I made a [version history](https://github.com/citybound/citybound/wiki/Version-History) page to keep track and provide an collated overview of releases. I do have plans which I'm waiting for Anselm's feedback before I continue.
 
+Anselm:
+* Already better, try to now take each bullet point and write each sentence in it also as a (sub-)bulletpoint, later we will continue to improve it
+
 # Development History
 
 ## Initial Announcement, JavaScript and WebGL (2014 - 2016)
