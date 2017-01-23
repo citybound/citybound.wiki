@@ -6,14 +6,18 @@
 
 Remarks by Anselm:
 * I removed the initial section about what Citybound is - that is already explained elsewhere and I would like to be in control of such central messaging
-* This initial version of the history collected by `Yukineko-san` is very thorough, but hard to read - I think a mostly-list format with more headlines would give the document much more structure and give an easier overview
+* This initial version of the history collected by `mmuji` is very thorough, but hard to read - I think a mostly-list format with more headlines would give the document much more structure and give an easier overview
 
-Yukineko-san:
+mmuji:
 * Let me know what you think of the new format Anselm! 😄 
-* I made a [version history](https://github.com/citybound/citybound/wiki/Version-History) page to keep track and provide an collated overview of releases. I do have plans which I'm waiting for Anselm's feedback before I continue.
 
 Anselm:
 * Already better, try to now take each bullet point and write each sentence in it also as a (sub-)bulletpoint, later we will continue to improve it
+
+mmuji:
+
+* Removed the version history page as you requested. Gee I have no idea of Github's features haha, thanks.
+* I'm guessing you want the wiki page to have a format somewhat similar to your Devblog? In summarised points?
 
 # Development History
 
