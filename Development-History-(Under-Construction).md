@@ -159,16 +159,32 @@ Anselm announced that he was working on a “mind-blowing super-secret update”
 
 #### **First Quarter (Q1)**
 
-* On the 9th of January, Anselm announced on the Citybound Subreddit that “Tomorrow will be my first working day at my new job: Citybound”, in which on the same day posted an update that he had added a new Contributor License Agreement and implemented new camera controls, corrected documentations, cleaned up rendering and text-rendering codes contributed by community members 'Kingoflolz' and 'martinrlilja'. 
+* On the 9th of January, Anselm announced on the Citybound Subreddit that “Tomorrow will be my first working day at my new job: Citybound”. 
+ * New Contributor License Agreement was wrietten and added
+ * Implemented new camera controls, corrected documentations, cleaned up rendering and text-rendering codes contributed by community members `Kingoflolz` and `martinrlilja`. 
 
-* On the 10th of January, two bug fixes including Citybound not running on older Mac OS versions and self-intersecting roads not being built properly was fixed. New community contributed implementations included of camera pitching, making Rust compatible with the latest version of Rust allowing for incremental compilation. Further code cleaning was further done on the planning UI code. 
+* On the 10th of January, two bug fixes including Citybound not running on older Mac OS versions and self-intersecting roads not being built properly was fixed. 
+ * Implemented Camera pitching and Rust compatibility with the latest version of Rust allowing for incremental compilation. 
+ * Further code cleaning was further done on the planning UI code. 
 
-* By 11th of January, a plan with in regards to modding was improvised utilising Dynamic Rust libraries after discussion with community contributors on Github.  The update also stated a bigger focus would be on clarifying “UI-related developments blocked by a lack of clear concept about code UI architecture”. A simple workaround for a bug on clicking on existing built roads causing a simulation panic. 
+* By 11th of January, a plan with in regards to modding was improvised utilising Dynamic Rust libraries after discussion with community contributors on Github. 
+ * Bigger focus would be on clarifying “UI-related developments blocked by a lack of clear concept about code UI architecture”.
+ * Simple workaround for a bug on clicking on existing built roads causing a simulation panic was implemented. 
 
-* A pull-request making “low-level rgibf” more idiomatic for Rust was integrated and the adoption of rustfmt and continuous integration (Travis) was also implemented on 12th of January. On the same day a guild written by Anselm about how set-up for contributing was written for the community willing to contribute to the code.  
+* Pull-request making “low-level rgibf” more idiomatic for Rust was integrated and the adoption of rustfmt and continuous integration (Travis) was also implemented on 12th of January.
+ * How to be completely set-up for contributing guide was written. 
 
-* Work began on radical simplification of low-level engine code, along with community contributor `martinrlilja` beginning "the first sketch of simple-mod loading" on the 13th of January. By the 16th, this simplification was complete resulting in further optimizations and preventing "an entire class of bugs."
+* Work began on radical simplification of low-level engine code.
+ * Community contributor `martinrlilja` begins "the first sketch of simple-mod loading" on the 13th of January.
+ * By the 16th, this simplification was complete resulting in further optimizations and preventing "an entire class of bugs."
 
-* Documentation and code cleaning of the low-level engine began on the 17th and 18th of January. Anselm had also decided and announced a two-phased working cycle consisting of a Phase A which introduces new features and a Phase B which aims to  fix bugs, polish architectures, clean, refine and optimize the code. Anselm stated that he would continue on phase B until the end of January where he will then begin working on a basic economy in phase A again. 
+* Documentation and code cleaning of the low-level engine began on the 17th and 18th of January. 
+ * A Two-phased working cycle consisting of a Phase A which introduces new features and a Phase B which aims to  fix bugs, polish architectures, clean, refine and optimize the code was announced. 
+ * Phase B to be continued until the end of January where he will then begin working on a basic economy in phase A again. 
+ * By 19th of January the Kay actor system documentation was up to date and Gitter chatroom was established for developer discussions.  
 
-* By 19th of January the Kay actor system documentation was up to date and Gitter chatroom was established for developer discussions.  
+* Proposals written for a mod store and a showcaser webapp on the 20th of January.
+ * Cleaning and implementation of new architecture had also began. Anticipated to be done in 1-2 days. 
+
+* A new updated prototype was announced on the 23rd of January. The new prototype was to be released "possibly this week (within 23rd - 29th) with "as many bug fixes as possible"   
+ * Work had been continued on re-writing and simplifying the planning code.
