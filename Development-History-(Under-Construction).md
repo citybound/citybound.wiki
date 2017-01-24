@@ -14,11 +14,6 @@ Yukineko-san:
 Anselm:
 * Already better, try to now take each bullet point and write each sentence in it also as a (sub-)bulletpoint, later we will continue to improve it
 
-Yukineko-san:
-
-* Removed the version history page as you requested. Gee I have no idea of Github's features haha, thanks.
-* I'm guessing you want the wiki page to have a format somewhat similar to your Devblog? In summarised points?
-
 # Development History
 
 ## Initial Announcement, JavaScript and WebGL (2014 - 2016)
