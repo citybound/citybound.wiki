@@ -16,6 +16,7 @@ This wiki serves as the main source of detailed information about the game.
 
 * [How to report bugs](https://github.com/citybound/citybound/wiki/How-to-report-bugs)
 * [How to be Completely Setup to Contribute](https://github.com/citybound/citybound/blob/master/CONTRIBUTING.md)
+* [Code Documentation](https://citybound.github.io/citybound/kay/index.html)
 
 # Links & Resources
 
