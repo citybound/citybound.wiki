@@ -1,6 +1,6 @@
 **Note:** *This document is work-in-progress and does not (yet) constitute official documentation of the Citybound project.*
 
--Amselm
+-Anselm
 
 ***
 
