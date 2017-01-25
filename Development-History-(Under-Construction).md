@@ -186,5 +186,6 @@ Anselm announced that he was working on a “mind-blowing super-secret update”
 * Proposals written for a mod store and a showcaser webapp on the 20th of January.
  * Cleaning and implementation of new architecture had also began. Anticipated to be done in 1-2 days. 
 
-* A new updated prototype was announced on the 23rd of January. The new prototype was to be released "possibly this week (within 23rd - 29th) with "as many bug fixes as possible"   
+* A new updated prototype was announced on the 23rd of January. 
+ * New prototype was to be released "possibly this week (within 23rd - 29th) with "as many bug fixes as possible"   
  * Work had been continued on re-writing and simplifying the planning code.
