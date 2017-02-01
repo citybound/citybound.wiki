@@ -1,4 +1,4 @@
-# Roads & Traffic Prototype 1
+**THIS VERSION IS OUTDATED AND SUPERSEDED BY [Road & Traffic Prototype 1.1](https://github.com/citybound/citybound/wiki/Road-&-Traffic-Prototype-1.1)**
 
 # Downloading
 
