@@ -29,7 +29,8 @@ You can also find the full change log there
 
 ### Drawing Road Strokes
 
-* Create new stroke: `Click` for each control point, `Double Click` last control point to finish stroke.
+* Create new stroke: `Click` for each control point
+* **`Double Click` last control point to finish stroke.**
 * Undo: `Ctrl` + `Z` / `Cmd` + `Z`
 * Redo: `Ctrl` + `Shift` + `Z` / `Cmd` + `Shift` + `Z`
 * Set number of lanes for next stroke: `1`, `2`, ..., `9`
