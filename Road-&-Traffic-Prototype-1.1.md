@@ -1,12 +1,6 @@
-**WORK IN PROGRESS, DOESN'T EXIST YET**
-
 (Citybound v0.1.1)
 
-## Downloading
-
-Go to [the release](https://github.com/aeickhoff/citybound/releases) and get the binary for your platform!
-
-You can also find the full change log there
+## [Download & Changelog](https://github.com/citybound/citybound/releases/tag/v0.1.1)
 
 ## Minimum Requirements
 
