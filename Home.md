@@ -9,7 +9,11 @@ This wiki serves as the main source of detailed information about the game.
 
 # Releases & Manuals
 
+* [Road & Traffic Prototype 1.1](Road-&-Traffic-Prototype-1.1)
+
+Old:
 * [Road & Traffic Prototype 1](Road-&-Traffic-Prototype-1)
+
 
 # Guides
 
