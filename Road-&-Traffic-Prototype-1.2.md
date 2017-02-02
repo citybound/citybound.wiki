@@ -1,5 +1,3 @@
-**WORK IN PROGRESS**
-
 (Citybound v0.1.2)
 
 ## [Download & Changelog](https://github.com/citybound/citybound/releases/tag/v0.1.2)
