@@ -5,13 +5,19 @@
 ## Minimum Requirements
 
 * x86_64 Windows/MacOS/Linux Platform
-* OpenGL 3.2 compliant GPU
+* OpenGL 3.2 compliant graphics card **with newest drivers**
 * Good luck
 
 ## Running
 
 * You might need to explicitly allow running untrusted applications on Windows & MacOS
 * You need to mark the file as executable under linux
+
+## [How to report bugs](https://github.com/citybound/citybound/wiki/How-to-report-bugs)
+
+## Other Feedback
+
+The best way to provide all kinds of feedback is to create a post in [the official community](https://www.reddit.com/r/Citybound/)
 
 ## Controls **(NEW!)**
 
@@ -54,9 +60,3 @@ Depending on the zoom level, you either manipulate a whole road, one side of a r
 
 * Create 10x10 grid plan: `G`
 * Create 15x15 grid plan: `Shift` + `G`
-
-## [How to report bugs](https://github.com/citybound/citybound/wiki/How-to-report-bugs)
-
-## Other Feedback
-
-The best way to provide all kinds of feedback and discuss it with other people from the community is by creating a post on [reddit.com/r/Citybound](https://www.reddit.com/r/Citybound/)
