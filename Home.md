@@ -31,7 +31,7 @@ This wiki serves as the main source of detailed information about the game.
 * [Something Aweful Citybound Thread](https://forums.somethingawful.com/showthread.php?threadid=3624115&userid=0&perpage=40&pagenumber=23)
 * [Crowdfunding on Patreon](http://patreon.com/citybound)
 * [Video Updates on YouTube](https://www.youtube.com/channel/UCMXHiBigfRbunsGLOm0Cpsw) / [Livestreaming on Beam](https://beam.pro/ae_play)
-* [Twitter](https://twitter.com/CityboundSim) / [Email Newsletter](https://twitter.us3.list-manage.com/subscribe/post?u=2acfb02693440cb54af9c2e6a&id=d6cd63c85e)
+* [Twitter](https://twitter.com/CityboundSim) / [Email Newsletter](https://app.mailerlite.com/webforms/landing/x1z6g7)
 * [Open Source](https://github.com/citybound/citybound) / [Bugtracking](https://github.com/citybound/citybound/issues) / [Mid-Term Planning](https://github.com/citybound/citybound/milestones)
 
 # Wiki Rules
