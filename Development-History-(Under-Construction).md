@@ -6,12 +6,9 @@
 
 Remarks by Anselm:
 * I removed the initial section about what Citybound is - that is already explained elsewhere and I would like to be in control of such central messaging
-* This initial version of the history collected by `Yukineko-san` is very thorough, but hard to read - I think a mostly-list format with more headlines would give the document much more structure and give an easier overview
 
-Yukineko-san:
-* Let me know what you think of the new format Anselm! 😄 
+* This initial version of the history collected is very thorough, but hard to read - I think a mostly-list format with more headlines would give the document much more structure and give an easier overview
 
-Anselm:
 * Already better, try to now take each bullet point and write each sentence in it also as a (sub-)bulletpoint, later we will continue to improve it
 
 # Development History
@@ -100,48 +97,79 @@ Lane overlap detection and making cars aware of overlaps was further implemented
 
 * The 6th development diary “Zoning, Struggling, Parceling” update on the 21st of March focused on zoning and radically “simplifying the Citybound user interface.” The development of the zoning user interface was for the end user to first draw the shape of the zone and the choose what zone type it will be. Mixed use zoning was also implemented. The developer diary also outlined that all city buildings would also be zones, including police and fire stations, land fill, schools airports etc. Anselm had also revealed some trouble using Git to organise branches with Michael’s geometry work and troubles with merging branches and disorganisation which led to Michael being forced to create a new fresh branch from Anselm’s state, reintroducing all of his recent changes manually. Initial parcelling development was also showcased.
 
-* The 8th developer’s diary “Technical Background Work”, posted on the 27th of April  written by Michael explored on upgrading the 2D drawing library used for debugging geometric problems, the use of straight skeleton codes, the parallel geometric structures and parallel coordinates, graduating from 32-bit to 64-bit development, a new vector matrix library, simplified module definitions, github’s atom, the initial designs of planning mode, Anselm’s static single assignment meta programming library called CodeBuilder and ES6. The diary also mentions that Anselm himself was busy with ‘under-the-cover’ programming and preparations for a very complex economy system.  
+* The 8th developer’s diary “Technical Background Work”, posted on the 27th of April  written by Michael explored on:
+ * Upgrading the 2D drawing library used for debugging geometric problems
+ * Use of straight skeleton codes, the parallel geometric structures and parallel coordinates
+ * Graduating from 32-bit to 64-bit development
+ * A new vector matrix library
+ * Simplified module definitions
+ * Github’s atom and the initial designs of planning mode
+ * Anselm’s static single assignment meta programming library called CodeBuilder and ES6
+ 
+* The Diary also mentions that Anselm himself was busy with ‘under-the-cover’ programming and preparations for a very complex economy system.  
 
 #### **Second Quarter (Q2)**
 
-* A video update was posted on the 9th of June called “June 2015 Update (Mystery Feature)” conceived the newly implemented planning mode. Another video update on the 19th of June “The Road to Alpha Week 66 – More on Planning Mode” was posted on the development blog. The update introduced customisable minimum road setbacks and height restrictions in planning mode on zones.
+* A video update was posted on the 9th of June called “June 2015 Update (Mystery Feature)” conceived the newly implemented planning mode. 
+
+* Video update on the 19th of June “The Road to Alpha Week 66 – More on Planning Mode” was posted on the development blog.  * Introduced customisable minimum road setbacks and height restrictions in planning mode on zones.
 
 
 #### **Third Quarter (Q3)**
 
-* In August the 15th, “A week with Michael” text update was posted, revealing that Anselm had moved back to Munich, Germany from Russia. The update also announced that Michael had traveled to Munich from his hometown of Melbourne, Australia for a week to do pair-programming on Citybound. The update discussed goals of multithreading, migration to Electron.js, hardcore IPC memory sharing, agent storage of binary data, and agent interactions and Michael’s state machine model.
+* In August the 15th, “A week with Michael” text update was posted, revealing that Anselm had moved back to Munich, Germany from Russia. 
+ * The update also announced that Michael had traveled to Munich from his hometown of Melbourne, Australia for a week to do pair-programming on Citybound. 
+ * Goals of multithreading, migration to Electron.js, hardcore IPC memory sharing, agent storage of binary data, and agent interactions and Michael’s state machine model were discussed.
 
 * A video update posted on the 23rd of September “The Road to Alpha, Week 89 – Theory and Practice” expanded on these concepts and discussed saved states.
 
 #### **Fourth Quarter (Q4)**
 
-* Anselm had announced on the 12th of November in “The Road to Alpha, Week 96 – Committing to ...” video update that he would make the game partially open sourced, through open sourcing small modules of the then game engine that was in development. The update video update also discussed that there a lot of background work in progress towards the game engine, and that livestreams would be done at Friday and Saturday Mornings Central European time. 
+* Anselm had announced on the 12th of November in “The Road to Alpha, Week 96 – Committing to ...” video update that he would make the game partially open sourced.
+ * Small modules of the then game engine that was in development. 
+ * Video update also discussed that there a lot of background work in progress towards the game engine
+ * Livestreams would be done at Friday and Saturday Mornings Central European time was announced. 
 
-* On the 27th of November, Anselm had migrated to do livestreams on Beam.pro as opposed to Twitch due to lower stream delays. On the same day, another update was posted where Anselm had announced that Michael had left Citybound due to “unrelated personal issues”. The paired programmers parted on “best terms” with Michael's code being open source for “best use of it in the future.”
+* On the 27th of November, Anselm had migrated to do livestreams on Beam.pro as opposed to Twitch due to lower stream delays. 
+ * Another update was posted where Anselm had announced that Michael had left Citybound due to “unrelated personal issues”. 
+ * The paired programmers parted on “best terms” with Michael's code being open source for “best use of it in the future.”
 
 ### 2016
 ***
 
 #### **First Quarter (Q1)**
 
-* Clearer goals were announced on the 6th of January in the video update “A Promising 2016” which consisted of a preparation phase, Alpha 1 phase – “Make it run and intractable”, Alpha 2 phase – “Slowly add complexity”, Alpha 3 phase – “Make it a game” and a Long-Term goal phase – “Make it Citybound”. The video update also reflected on major events in regards to development and progress of the game in 2015.
+* Clearer goals were announced on the 6th of January in the video update “A Promising 2016” which consisted of:
+ * A preparation phase, Alpha 1 phase – “Make it run and intractable”.
+ * Alpha 2 phase – “Slowly add complexity”.
+ * Alpha 3 phase – “Make it a game” and a Long-Term goal phase – “Make it Citybound”. The video update also reflected on major events in regards to development and progress of the game in 2015.
 
 ## Migration to C++ (February 2016 – December 2016)
 
 #### **First Quarter (Q1)**
 
-* On the 1st of February, a text update “After just two years, I’m starting properly!” was posted which announced that Citybound be written to C++. Anselm says that “During the whole development of Citybound I was half-knowingly waiting for the day where my selection of technologies would turn out to be inadequate. This day has come.” Anselm had found that “JavaScript and WebGL [were] amazing for what they [were], but for what I want[ed] to do (create the best sim game ever) they’re too slow and too restrictive.” Anselm had revealed that he “needed to see [JavaScript and WebGL] fail before my own eyes, after actually trying.” Anselm had decided that the point that he had failed was “after implementing custom memory handling”. By this point he then realised and writes in the update “my workarounds were beautiful, but in practice impossible”. 
+* On the 1st of February, a text update “After just two years, I’m starting properly!” was posted which announced that Citybound be written to C++. 
+ * Anselm says that “During the whole development of Citybound I was half-knowingly waiting for the day where my selection of technologies would turn out to be inadequate. This day has come.” 
 
-* The update post also discussed how old code would be used and ported to C++, with the road, economy and graphics and all other gameplay elements needed to be rewritten.  Other advantages and queries which contributed to the switch from JavaScript and WebGL to C++ was also discussed in the post. 
+ * Decided that the point that he had failed was “after implementing custom memory handling”. By this point he then realised and writes in the update “my workarounds were beautiful, but in practice impossible”. 
 
-* On the 18th of March, a text update was provided by one of the Citybound music composers, Dane. He revealed that the original plan for Citybound was to “write a few pieces of music for each season in game (about 4 pieces per season), with each piece lasting approximately 5 minutes in length.” The post mentions that eight pieces were carefully written between Dane and the other composer, Chris, and that in 2015, both composers had other projects that they needed to work on. Furthermore, by February 2016, Dane assures that the small Citybound team of three “is still kicking and [they’ve] stayed in touch.” By March, the goal “was to have a total soundtrack length nearing the 2-hour mark” and was currently at an “hour and four minutes mark” at the time. The post discusses the end goal was “to write enough music to create a vastly immersive, diverse playing experience as well as get great pieces out into the world.”
+ * The update post also discussed how old code would be used and ported to C++, with the road, economy and graphics and all other gameplay elements needed to be rewritten.  Other advantages and queries which contributed to the switch from JavaScript and WebGL to C++ was also discussed in the post. 
+
+* On the 18th of March, a text update was provided by one of the Citybound music composers, Dane. 
+ * Original plan for Citybound was to “write a few pieces of music for each season in game (about 4 pieces per season), with each piece lasting approximately 5 minutes in length.” 
+ * Eight pieces were carefully written between Dane and the other composer, Chris, and that in 2015, both composers had other projects that they needed to work on. Furthermore, by February 2016, Dane assures that the small Citybound team of three “is still kicking and [they’ve] stayed in touch.” 
+ * By March, the goal “was to have a total soundtrack length nearing the 2-hour mark” and was currently at an “hour and four minutes mark” at the time. The post discusses the end goal was “to write enough music to create a vastly immersive, diverse playing experience as well as get great pieces out into the world.”
 
 #### **Second Quarter (Q2)**
 
-* By the 17th of April, a basic ‘compass’ – a “core geometry module”, a ‘whiteboard’ – “a helper library to quickly display 2D drawings, Izy – another “helper library for iterators in C++” was implemented. The text update further mentions that Anselm was implementing Monet – “a custom-tailored minimal deferred and physical based rendering engine”. A goal towards “Benchmark 1” was also summarized, which consisted of re-implementing basic planning mode for roads and traffic simulation. Along with stress testing the traffic simulations and ‘renderer’ with the maximum amount of cars.  
-Anselm announced that he was working on a “mind-blowing super-secret update” on the 29th of May in the “Backgrounds: A Tale of Two Worlds” post. The text update also discusses and explores state handling and introducing exploring and adopting “double buffers” – a type of graphics memory handler concept to implement into the memory handling of the simulation. 
+* By the 17th of April, a basic ‘compass’ – a “core geometry module”, a ‘whiteboard’ – “a helper library to quickly display 2D drawings, Izy – another “helper library for iterators in C++” was implemented. 
 
-* On the 13th of July, Anselm discusses memory layouts, the lowest common denominators, the actors and messaging passing system. He also mentions he is planning to be moving countries soon and that he is still working on his “mind-blowing, super-secret update” in which states that he “doesn’t know how long it will take.” 
+ * Monet – “a custom-tailored minimal deferred and physical based rendering engine” was implemented. 
+ * Goal towards “Benchmark 1” which consisted of re-implementing basic planning mode for roads and traffic simulation and stress testing the traffic simulations and ‘renderer’ with the maximum amount of cars.  
+ * A “mind-blowing super-secret update” on the 29th of May in the “Backgrounds: A Tale of Two Worlds” post was announced. The text update also discussed and explored state handling and introducing exploring and adopting “double buffers”.
+
+* On the 13th of July, Anselm discusses memory layouts, the lowest common denominators, the actors and messaging passing system. 
+ * Anselm had also mentioned he was planning to be moving countries soon and that he is still working on his “mind-blowing, super-secret update” in which states that he “doesn’t know how long it will take.” 
 
 ## The Switch to Rust (2016 – Onwards)
 
@@ -152,7 +180,11 @@ Anselm announced that he was working on a “mind-blowing super-secret update”
 
 * A Reddit post made on the 22nd of November “So I just talked to Santa…” on the Citybound subreddit by Anselm hinted that a ‘gift’ would be coming on Christmas day. 
 
-* On the 25th of December, a video update “Christmas 2016 Announcement” was posted, where Anselm had an announced that he moved to Iceland for 6 months, and that he had switched to implementing Citybound natively using Rust. He also announced a new long term plan in which he would use Patreon be financially independent in order to focus his efforts solely on Citybound full time. The game also became fully open source and became the code became fully available on Github. A “Roads and Traffic Prototype 1” was released which was the result of 2-3 months of “getting something interactive going”. 
+* On the 25th of December, a video update “Christmas 2016 Announcement” was posted, where Anselm had an announced that he moved to Iceland for 6 months, and that he had switched to implementing Citybound natively using Rust. 
+
+ * A new long term plan was announced in which Patreon would be used to be financially independent in order to focus efforts solely on Citybound full time. 
+ * The game also became fully open source and became the code became fully available on Github. 
+ * A “Roads and Traffic Prototype 1” was released which was the result of 2-3 months of “getting something interactive    going”. 
 
 ### 2017
 ***
