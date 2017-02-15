@@ -93,9 +93,13 @@ The second developer diary update “Intersection soup” posted on the 10th of 
 * On January 12th, the third developer diary “The Struggle” further explored lane overlaps in intersections. An idea conceived by Michael was implemented on the arbitrary paths debugging tool to aid in the investigation of missing overlaps in intersections. It was concluded that the overlap intervals were completely fine, however there was a bug in the code of the debugging tool that drew the coloured lines. Another bug was also fixed with merging overlaps. 
 Lane overlap detection and making cars aware of overlaps was further implemented in the fourth development diary on the 14th of January. The diary explored basic collision avoidance with low speed working “really well” but high speeds only stopping after entering the intersection. A bug in the calculation was also fixed providing a more stable traffic behaviour. 
 
-* By the 5th of March, traffic lights, T-intersections, cars and traffic light interactions and lane changing and merging behaviours were implemented in the 5th development diary “Back to Business”. The diary also outlined that Michael had been working on a ‘Straight Polygon Skeletons’ geometric algorithm for other applications in Citybound such as roof geometries and parcelling. 
+* By the 5th of March, traffic lights, T-intersections, cars and traffic light interactions and lane changing and merging behaviours were implemented in the 5th development diary “Back to Business”. 
+ * Michael had been working on a ‘Straight Polygon Skeletons’ geometric algorithm for other applications in Citybound such as roof geometries and parcelling. 
 
-* The 6th development diary “Zoning, Struggling, Parceling” update on the 21st of March focused on zoning and radically “simplifying the Citybound user interface.” The development of the zoning user interface was for the end user to first draw the shape of the zone and the choose what zone type it will be. Mixed use zoning was also implemented. The developer diary also outlined that all city buildings would also be zones, including police and fire stations, land fill, schools airports etc. Anselm had also revealed some trouble using Git to organise branches with Michael’s geometry work and troubles with merging branches and disorganisation which led to Michael being forced to create a new fresh branch from Anselm’s state, reintroducing all of his recent changes manually. Initial parcelling development was also showcased.
+* The 6th development diary “Zoning, Struggling, Parceling” update on the 21st of March focused on zoning and radically “simplifying the Citybound user interface.” 
+ * Development of the zoning user interface was for the end user to first draw the shape of the zone and the choose what zone type it will be. 
+ * Mixed use zoning was also implemented. The developer diary also outlined that all city buildings would also be zones, including police and fire stations, land fill, schools airports etc. 
+ * Some trouble using Git to organise branches with Michael’s geometry work and troubles with merging branches and disorganisation were revealed and discussed.
 
 * The 8th developer’s diary “Technical Background Work”, posted on the 27th of April  written by Michael explored on:
  * Upgrading the 2D drawing library used for debugging geometric problems
@@ -112,7 +116,8 @@ Lane overlap detection and making cars aware of overlaps was further implemented
 
 * A video update was posted on the 9th of June called “June 2015 Update (Mystery Feature)” conceived the newly implemented planning mode. 
 
-* Video update on the 19th of June “The Road to Alpha Week 66 – More on Planning Mode” was posted on the development blog.  * Introduced customisable minimum road setbacks and height restrictions in planning mode on zones.
+* Video update on the 19th of June “The Road to Alpha Week 66 – More on Planning Mode” was posted on the development blog.   
+ * Introduced customisable minimum road setbacks and height restrictions in planning mode on zones.
 
 
 #### **Third Quarter (Q3)**
