@@ -22,6 +22,12 @@ This wiki serves as the main source of detailed information about the game.
 * [How to be Completely Setup to Contribute](https://github.com/citybound/citybound/blob/master/CONTRIBUTING.md)
 * [Code Documentation](https://citybound.github.io/citybound/kay/index.html)
 
+# Gitter Developer Chats
+
+* [Citybound](https://gitter.im/citybound/Lobby)
+* [Showcaser](https://gitter.im/citybound/showcaser)
+* [Modstore](https://gitter.im/citybound/modstore) 
+
 # Links & Resources
 
 * [Official Homepage](http://cityboundsim.com/)
