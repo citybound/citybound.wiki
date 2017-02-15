@@ -20,22 +20,40 @@ Remarks by Anselm:
 
 #### **First Quarter (Q1)**
 
-* Citybound was first announced on the 2nd of March, 2014 in a development blog post dubbed ‘Citybound – The Beginning’. The announcement stated that the game was initially to be developed using JavaScript, WebGL, HTML5 and node-webkit technologies. The game was to be single player offline only and was intended to be easily modded utilising the JaveScript language. Basic functions of the game were already developed and implemented such as basic road layouts and basic procedural building generation being showcased in a prototype. After the initial announcement, the game received a hugely positive reaction, with over 100,000 unique visitors on the development blog, 500 comments on 9 subreddits, over 1600 newsletter subscribers, 480 Twitter followers, over $380 of donations, ฿ 0.23 ($150) and Ð 28,000 ($30) within the first two days.
+* Citybound was first announced on the 2nd of March, 2014 in a development blog post dubbed ‘Citybound – The Beginning’.  
+ * Initially to be developed using JavaScript, WebGL, HTML5 and node-webkit technologies. 
+ * To be single player offline only and was intended to be easily modded utilising the JaveScript language. 
+ * Basic functions of the game were already developed and implemented such as basic road layouts and basic procedural building generation being showcased in a prototype. 
+ * After the initial announcement, the game received a hugely positive reaction: 
+   * Over 100,000 unique visitors on the development blog
+    * 500 comments on 9 subreddits
+    * Over 1600 newsletter subscribers
+    * 480 Twitter followers
+    * over $380 of donations, ฿ 0.23 ($150) and Ð 28,000 ($30) within the first two days.
 
-* By 11th of March, the game had further development on pathfinding, with further plans to implement camera controls and a zoning interface according to the devblog post “The Road to Alpha, Slow Start – Week 1- A Slow Start”.  It was also announced that a small weekly update approach would be posted on the devblog to update readers on the development of Citybound.
+* By 11th of March, the game had further development on pathfinding, with further plans to implement camera controls and a zoning interface according to the devblog post “The Road to Alpha, Slow Start – Week 1- A Slow Start”. 
+ * Small weekly updates approach would be posted on the devblog to update readers on the development of Citybound.
 
-* On the 19th of March, the second weekly update “The Road to Alpha, Week 2 – Camera, Action!” was published, showcasing the newly implemented camera controls and further developments on roads such as road snapping and code cleaning. A system for “handling and rendering large mostly-static geometries” was also implemented.
+* On the 19th of March, the second weekly update “The Road to Alpha, Week 2 – Camera, Action!” was published
+ * showcasing the newly implemented camera controls and further developments on roads such as road snapping and code cleaning. 
+ * System for “handling and rendering large mostly-static geometries” was also implemented.
 
-* By the 25th of March, tilt camera controls, a main menu, and a zoning UI was implemented and showcased in a video update in “The Road to Alpha, Week 3 – A Fresh Canvas”. An interface for red-green colour blindness was also developed.
-Dynamic procedural building generation and a procedural geometry system were implemented on the 9th of April in the “Road to Alpha, Week 5 – Every Small Town Starts Small” Devblog update.
+* By the 25th of March, tilt camera controls, a main menu, and a zoning UI was implemented and showcased in a video update in “The Road to Alpha, Week 3 – A Fresh Canvas”. 
+ * An interface for red-green colour blindness was also developed.
+ 
+* Dynamic procedural building generation and a procedural geometry system were implemented on the 9th of April in the “Road to Alpha, Week 5 – Every Small Town Starts Small” Devblog update.
 
 #### **Second Quarter (Q2)**
 
-* “The Road to Alpha, Week 6 - Intermezzo and Community Activity” update on the 15th of April 2014 implemented Core City Dynamics which consisted of a resource management system. A community activity was also initiated with the community suggesting names for businesses, factories etc that they may wish to see in Citybound.  
+* “The Road to Alpha, Week 6 - Intermezzo and Community Activity” update on the 15th of April 2014 implemented Core City Dynamics which consisted of a resource management system.
+ * Community activity was also initiated with the community suggesting names for businesses, factories etc that they may wish to see in Citybound.  
 
-* During “The Road to Alpha, Week 7 – First Signs of Gameplay Detected”, update on the 23rd of April, it was decided that Citybound will have “both a statistical and agent-based simulation.” A statistical simulation for planning and demand was implemented, along with a resource management system and city dynamics.  A construction planner, building type system and global simulation parameters were also implemented in the update.
+* During “The Road to Alpha, Week 7 – First Signs of Gameplay Detected”, update on the 23rd of April, it was decided that Citybound will have “both a statistical and agent-based simulation.” 
+ * Statistical simulation for planning and demand was implemented, along with a resource management system and city dynamics.  
+ * A construction planner, building type system and global simulation parameters were also implemented.
 
-* Anselm announced that he quit his part time job to allow further focus on Citybound and University on the 29th of April in the “The Road to Alpha, Week 8 Intermezzo and Big Announcement” devblog update. He had also started working on the integration of traffic simulation with the city simulation.
+* Anselm announced that he quit his part time job to allow further focus on Citybound and University on the 29th of April in the “The Road to Alpha, Week 8 Intermezzo and Big Announcement” devblog update. 
+ * Work began on the integration of traffic simulation with the city simulation.
 
 * By the 7th of May, the statistical and agent-based system began being connected, a user interface that displayed information on residents/employees and a time system was implemented on “The Road to Alpha, Week 9 – A Day In the life of a Citizen” update. 
 
