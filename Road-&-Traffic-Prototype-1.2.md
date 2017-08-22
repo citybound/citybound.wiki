@@ -55,7 +55,7 @@ You need to build the road by pressing enter or return. You can still add new ro
 ### Spawning Cars
 Press 'C' to simulate cars.
 * Spawn cars: `C` (you can see the number of cars in the small debug text in the top left corner as "batch 8000")
-  * **Before hitting this key, you must build the road or an error my occur.**
+  * **Before hitting this key, you must build the road or an error may occur.**
 
 ### Creating a grid
 If you want a large grid you can use these controls.
