@@ -1,4 +1,4 @@
-(Citybound v0.2.0)
+Citybound v0.2.0 a.k.a "Grocery World"
 
 ## [Download & Changelog](https://github.com/citybound/citybound/releases/tag/v0.2.0)
 
