@@ -17,6 +17,10 @@ Start by running the program as you normally would on your OS.
 
 * The best way to provide all kinds of feedback is to create a post in [the official community](https://www.reddit.com/r/Citybound/)
 
+## Known Issues, Shortcomings
+
+* Citizens traveling to a building (home/grocery store) in a dead-end (even if it is a two-directional road), will never be able to return from there.
+
 ## Controls (and default bindings)
 
 ### UI/Windows
