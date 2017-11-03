@@ -9,11 +9,11 @@ This wiki serves as the main source of detailed information about the game.
 
 # Latest Release Manual
 
-* [Road & Traffic Prototype 1.2](Road-&-Traffic-Prototype-1.2)
+* [October 2017 Prototype 0.2.0](October-2017-Prototype-0.2.0)
 
 ---
 
-*Old: [Road & Traffic Prototype 1.1](Road-&-Traffic-Prototype-1.1), [Road & Traffic Prototype 1](Road-&-Traffic-Prototype-1)*
+*Old: [Road & Traffic Prototype 1.2](Road-&-Traffic-Prototype-1.2), [Road & Traffic Prototype 1.1](Road-&-Traffic-Prototype-1.1), [Road & Traffic Prototype 1](Road-&-Traffic-Prototype-1)*
 
 
 # Guides
