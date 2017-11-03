@@ -29,9 +29,9 @@ Start by running the program as you normally would on your OS.
 
 ### Camera
 To move the camera around the following controls allow you to pan, zoom, and rotate.
-* Pan Camera: `Shift` + `Move Mouse` *or* `W`/`A`/`S`/`D` *or* `↑`/`↓`/`←`/`→` **(NEW)**
-* Zoom Camera: `Scroll Up/Down` **(NEW)**
-* Rotate/Pitch Camera: `Alt` + `Move Mouse` **(NEW)**
+* Pan Camera: `Shift` + `Move Mouse` *or* `W`/`A`/`S`/`D` *or* `↑`/`↓`/`←`/`→`
+* Zoom Camera: `Scroll Up/Down`
+* Rotate/Pitch Camera: `Alt` + `Move Mouse`
 
 ### Roads
 #### Drawing Planned Roads
