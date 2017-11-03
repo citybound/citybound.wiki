@@ -11,7 +11,7 @@ Start by running the program as you normally would on your OS.
 * MacOS and Windows users might need to explicitly allow running untrusted applications
 * For Linux users mark the file as an executable before attempting to run
 
-## [How to report bugs](https://github.com/citybound/citybound/wiki/How-to-report-bugs)
+## [How to report bugs](https://github.com/citybound/citybound/blob/master/CONTRIBUTING.md#reporting-bugs)
 
 ## Other Feedback
 
