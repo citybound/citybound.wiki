@@ -20,6 +20,7 @@ Start by running the program as you normally would on your OS.
 ## Known Issues, Shortcomings
 
 * Citizens traveling to a building (home/grocery store) in a dead-end (even if it is a two-directional road), will never be able to return from there.
+* **The economy is not optimised at all yet** and might cause lags/slowness for large numbers of buildings
 
 ## Controls (and default bindings)
 
