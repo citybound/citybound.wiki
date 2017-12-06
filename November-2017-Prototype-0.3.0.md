@@ -22,6 +22,7 @@ Start by running the program as you normally would on your OS.
 * **The economy is not optimised at all yet** and might cause lags/slowness for large numbers of buildings
 * Resource offers (especially job offers) might temporarily get used over their maximum
 * Traffic can be very heavy, especially when many trips go to neighbouring towns, sometimes even causing gridlock if intersections get blocked
+* Road/lane ends can produce glitchy intersections sometimes
 
 ## Controls (and default bindings)
 
