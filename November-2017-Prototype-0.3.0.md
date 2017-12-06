@@ -1,4 +1,4 @@
-Citybound v0.2.0 a.k.a "Rural Town"
+Citybound v0.3.0 a.k.a "Rural Town"
 
 ## [Download & Changelog](https://github.com/citybound/citybound/releases/tag/v0.3.0)
 
