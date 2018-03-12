@@ -34,7 +34,7 @@ This wiki serves as the main source of detailed information about the game.
 * [Development Blog](http://blog.cityboundsim.com/)
 * [Main Community on Reddit](https://www.reddit.com/r/Citybound/)
 * [Simtropolis Citybound Subforum](http://community.simtropolis.com/forums/forum/265-citybound/)
-* [Something Aweful Citybound Thread](https://forums.somethingawful.com/showthread.php?threadid=3624115&userid=0&perpage=40&pagenumber=23)
+* [Something Awful Citybound Thread](https://forums.somethingawful.com/showthread.php?threadid=3624115&userid=0&perpage=40&pagenumber=23)
 * [Crowdfunding on Patreon](http://patreon.com/citybound)
 * [Video Updates on YouTube](https://www.youtube.com/channel/UCMXHiBigfRbunsGLOm0Cpsw) / [Livestreaming on Beam](https://beam.pro/ae_play)
 * [Twitter](https://twitter.com/CityboundSim) / [Email Newsletter](https://app.mailerlite.com/webforms/landing/x1z6g7)
