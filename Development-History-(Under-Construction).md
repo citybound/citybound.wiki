@@ -20,7 +20,7 @@ Remarks by Anselm:
 
 #### **First Quarter (Q1)**
 
-* Citybound was first announced on the 2nd of March, 2014 in a development blog post dubbed ‘[Citybound – The Beginning](http://aeplay.co/citybound-devblog/the-beginning)’.  
+* Citybound was first announced on the 2nd of March, 2014 in a development blog post dubbed ‘[Citybound – The Beginning](https://aeplay.org/citybound-devblog/the-beginning)’.  
  * Initially to be developed using JavaScript, WebGL, HTML5 and node-webkit technologies. 
  * To be single player offline only and was intended to be easily modded utilising the JaveScript language. 
  * Basic functions of the game were already developed and implemented such as basic road layouts and basic procedural building generation being showcased in a prototype. 
